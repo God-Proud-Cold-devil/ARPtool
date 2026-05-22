@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="ARPTool" version="1.0" description="Advanced ARP Security Testing Tool">
+    <info>
+        <name>ARPTool</name>
+        <version>1.0.0</version>
+        <author>Security Researcher</author>
+        <description>A comprehensive ARP testing toolkit for authorized security assessments</description>
+        <license>MIT License</license>
+    </info>
+
+    <build>
+        <compiler>MSVC or MinGW</compiler>
+        <standard>C++17</standard>
+        <output>arptool.exe</output>
+    </build>
+
+    <features>
+        <feature name="scanner">
+            <description>ARP-based network scanner for device discovery</description>
+            <enabled>true</enabled>
+        </feature>
+        <feature name="spoof">
+            <description>ARP spoofing for MITM attack simulation</description>
+            <enabled>true</enabled>
+        </feature>
+        <feature name="sniffer">
+            <description>Packet capture and HTTP data extraction</description>
+            <enabled>true</enabled>
+        </feature>
+        <feature name="defense">
+            <description>ARP cache monitoring and defense</description>
+            <enabled>true</enabled>
+        </feature>
+    </features>
+
+    <requirements>
+        <os>Windows 10/11 or Linux</os>
+        <privileges>Administrator/Root required for raw sockets</privileges>
+    </requirements>
+</project>
